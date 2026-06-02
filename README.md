@@ -1,8 +1,10 @@
 # hy-memory-hermes-plugin
 
-Cross-session long-term memory for **[Hermes Agent](https://github.com/)** — a thin
-bridge that connects Hermes to the official **[`hy-memory`](https://pypi.org/project/hy-memory/)**
+Cross-session long-term memory for **Hermes Agent** — a thin bridge that connects
+Hermes to the official **[`hy-memory`](https://pypi.org/project/hy-memory/)**
 cognitive memory SDK. Remember once, recall everywhere.
+
+**📖 中文安装指南 → [INSTALL.zh-CN.md](INSTALL.zh-CN.md)**
 
 > ⚠️ **UNOFFICIAL community bridge.** This project is an independent adapter. It is
 > **not** affiliated with, endorsed by, or maintained by Tencent or *alvinfei*. It
