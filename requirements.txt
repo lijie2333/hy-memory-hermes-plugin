@@ -1,0 +1,9 @@
+# The bridge installs the official HY Memory SDK from PyPI (MIT, by alvinfei).
+# pip auto-resolves its transitive deps:
+#   pydantic, numpy, openai, python-dotenv, pyyaml, chromadb, kuzu,
+#   langdetect, scikit-learn
+# (optional extras: qdrant / faiss / graph / redis / mysql — not needed for defaults)
+#
+# setup.sh installs this into <plugin>/.venv. Bump the pin deliberately and
+# re-run setup.sh to upgrade.
+hy-memory==1.2.16

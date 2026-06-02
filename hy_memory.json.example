@@ -1,0 +1,12 @@
+{
+  "server_url": "http://127.0.0.1:19527",
+  "mode": "ultra",
+  "user_id": "hermes-user",
+  "agent_id": "hermes",
+  "embedder_base_url": "https://api.siliconflow.cn/v1",
+  "embedder_model": "BAAI/bge-m3",
+  "embedder_dims": 1024,
+  "llm_base_url": "https://api.deepseek.com",
+  "llm_model": "deepseek-chat",
+  "top_k": 10
+}

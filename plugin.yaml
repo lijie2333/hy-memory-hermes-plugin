@@ -1,0 +1,25 @@
+name: hy_memory
+version: 1.0.0
+description: "HY Memory bridge (UNOFFICIAL) — connects Hermes Agent to the official hy-memory SDK (PyPI, MIT, by alvinfei): local HTTP server, semantic recall, profile/proactive memories, and pro/ultra LLM extraction."
+author: "李同学 (AI三班李同学)"
+
+# Installed into the plugin's OWN venv by setup.sh, NOT by `hermes memory setup`
+# (which would install into the gateway python, where the adapter never looks).
+# Declared here for parity/discoverability with the native memory providers.
+pip_dependencies:
+  - hy-memory==1.2.16
+
+# Prompted by `hermes plugins install` and saved to ~/.hermes/.env.
+# The adapter's _inject_credentials() feeds these into the spawned SDK server.
+requires_env:
+  - name: MEMORY_EMBEDDER_API_KEY
+    description: "Embedding API key (OpenAI-compatible, e.g. SiliconFlow) — required for recall."
+    url: "https://siliconflow.cn"
+    secret: true
+  - name: MEMORY_LLM_API_KEY
+    description: "LLM API key for fact extraction — required for pro/ultra modes."
+    secret: true
+
+# on_session_end is implemented in the adapter (flushes the final turn's async write).
+hooks:
+  - on_session_end

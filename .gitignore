@@ -1,0 +1,25 @@
+# Python venv (machine-specific, huge — built by setup.sh)
+.venv/
+venv/
+
+# Vendored SDK copy (we pip-install from PyPI instead)
+vendor/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Runtime / local state
+*.log
+hy_memory_server.log
+.DS_Store
+
+# Real config & secrets (only the .example templates are committed)
+hy_memory.json
+.env
+
+# Editor / backup noise
+*.bak
+*.bak.*
+*~
