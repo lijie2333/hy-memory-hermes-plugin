@@ -1,10 +1,29 @@
 # hy-memory-hermes-plugin
 
+**简体中文** ｜ [English ⤵](#english)
+
+给 **Hermes Agent** 装上跨会话长期记忆 —— 一个把官方 [`hy-memory`](https://pypi.org/project/hy-memory/)（PyPI · MIT）认知记忆 SDK 接进 Hermes 的轻量桥接。**记住一次，随处同行。**
+
+📖 **完整中文安装指南 → [INSTALL.zh-CN.md](INSTALL.zh-CN.md)**
+
+三步装好：
+
+```bash
+hermes plugins install lijie2333/hy-memory-hermes-plugin   # 1. 安装桥接
+sh ~/.hermes/plugins/hy_memory/setup.sh                    # 2. 建 venv + pip 装官方 SDK
+hermes memory setup && hermes gateway restart              # 3. 填密钥 + 重启网关
+hermes memory status                                       #    验证：看到 Health OK 即成功
+```
+
+> ⚠️ **非官方社区桥接**：与腾讯、`hy-memory` 作者（*alvinfei*）均无隶属关系。SDK 本体由 `pip` 从官方 PyPI **原样安装**，不转发、不修改；本仓库只是 Hermes `MemoryProvider` 适配器。详见 [CREDITS.md](CREDITS.md)。
+
+---
+
+## English
+
 Cross-session long-term memory for **Hermes Agent** — a thin bridge that connects
 Hermes to the official **[`hy-memory`](https://pypi.org/project/hy-memory/)**
 cognitive memory SDK. Remember once, recall everywhere.
-
-**📖 中文安装指南 → [INSTALL.zh-CN.md](INSTALL.zh-CN.md)**
 
 > ⚠️ **UNOFFICIAL community bridge.** This project is an independent adapter. It is
 > **not** affiliated with, endorsed by, or maintained by Tencent or *alvinfei*. It
